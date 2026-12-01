@@ -1,0 +1,64 @@
+[03:17:33] DISPLAY=:99, сценарий combat.txt
+[03:17:33] жду окно: дисплей :99, X-сокеты: :100, :99
+[03:17:43] дисплей клиента из /proc/4550/environ: :101 (был :99)
+[03:17:43] XAUTHORITY клиента: /tmp/xvfb-run.C4iBJc/Xauthority
+[03:17:57] окно 2097204 на :101: Minecraft* 26.3 | WINDOW=2097204 X=0 Y=152 WIDTH=1280 HEIGHT=720 SCREEN=0 | Map State: IsViewable
+[03:18:01] в логе найдено: [03:18:01] [Render thread/INFO] (Minecraft) Created: 1024x512x0 minecraft:textures/atlas/items.png-atlas
+[03:18:09] снимок 00-main-menu (окно 2097204, 715 КБ)
+[03:18:09] курсор 640,296
+[03:18:10] клик 640,296 (экран 640,448, кнопка 1)
+[03:18:15] снимок 01-world-list (окно 2097204, 391 КБ)
+[03:18:15] курсор 640,124
+[03:18:16] клик 640,124 (экран 640,276, кнопка 1)
+[03:18:16] курсор 483,637
+[03:18:17] клик 483,637 (экран 483,789, кнопка 1)
+[03:19:02] снимок 03-in-world (окно 2097204, 327 КБ)
+[03:19:02] курсор 797,637
+[03:19:02] клик 797,637 (экран 797,789, кнопка 1)
+[03:19:06] курсор 480,688
+[03:19:06] клик 480,688 (экран 480,840, кнопка 1)
+[03:19:51] снимок 03b-in-world-created (окно 2097204, 327 КБ)
+[03:19:51] отметка в логе: байт 6482719
+[03:19:51] создан файл-триггер run/aoe-devtest.flag
+[03:19:52] в логе найдено (новое): [03:19:52] [Server thread/INFO] (AgeOfEpoch-DevTest) AOETEST dps hits=10 requested=400.0 recorded=320.0 elapsed_ms=547 dps_chart=585.0 dps_hud=640.0 fight_activ
+[03:19:53] снимок 04-combat-hud (окно 2097204, 363 КБ)
+[03:19:53] в логе найдено (новое): [03:19:52] [Server thread/INFO] (AgeOfEpoch-DevTest) AOETEST gear_equip max_before=30.0 max_after=32.4 check_equip_raises_max=true
+[03:19:56] снимок 05-gear-equip-max-hp (окно 2097204, 326 КБ)
+[03:20:01] в логе найдено (новое): [03:20:01] [Server thread/INFO] (AgeOfEpoch-DevTest) AOETEST gear_unequip max_before=30.0 max_after=30.0 check_unequip_restores_max=true
+[03:20:02] снимок 06-gear-unequip-max-hp (окно 2097204, 331 КБ)
+[03:20:02] в логе найдено (новое): [03:20:01] [Server thread/INFO] (AgeOfEpoch-DevTest) AOETEST summary checks=74 failed=1
+[03:20:11] снимок 08-after-fight (окно 2097204, 328 КБ)
+[03:20:11] клавиша E
+[03:20:13] курсор 497,490
+[03:20:14] снимок 09-inventory-soulless-decheap (окно 2097204, 145 КБ)
+[03:20:14] курсор 534,490
+[03:20:16] снимок 10-inventory-soulless-neserite (окно 2097204, 143 КБ)
+[03:20:16] курсор 571,490
+[03:20:17] снимок 11-inventory-souled (окно 2097204, 139 КБ)
+[03:20:17] курсор 608,490
+[03:20:19] снимок 12-inventory-soul (окно 2097204, 148 КБ)
+[03:20:19] курсор 645,490
+[03:20:20] снимок 12b-inventory-soulless-whole (окно 2097204, 135 КБ)
+[03:20:20] клавиша E
+[03:20:22] удержание F7 400 мс (фокус: 2097204)
+[03:20:24] снимок 13-hud-hidden (окно 2097204, 333 КБ)
+[03:20:24] удержание F7 400 мс (фокус: 2097204)
+[03:20:26] снимок 14-hud-shown (окно 2097204, 327 КБ)
+[03:20:27] удержание F8 400 мс (фокус: 2097204)
+[03:20:28] снимок 15-hud-position (окно 2097204, 341 КБ)
+[03:20:29] jstack[combat]: pid 4550, 395 строк -> jstack-combat.txt
+[03:20:29] render thread:
+    "Render thread" #3 [4551] prio=5 os_prio=0 cpu=26542.98ms elapsed=166.78s tid=0x0000736124030ae0 nid=4551 runnable  [0x000073612cdfd000]
+    java.lang.Thread.State: RUNNABLE
+    at java.lang.invoke.LambdaForm$MH/0x000000000d58d800.invoke(java.base@25.0.5.1/LambdaForm$MH)
+    at java.lang.invoke.LambdaForm$MH/0x000000000c319c00.invokeExact_MT(java.base@25.0.5.1/LambdaForm$MH)
+    at jdk.internal.foreign.abi.DowncallStub/0x000000000d290c00.invoke(java.base@25.0.5.1/Unknown Source)
+    at java.lang.invoke.LambdaForm$DMH/0x000000000c315400.invokeStatic(java.base@25.0.5.1/LambdaForm$DMH)
+    at java.lang.invoke.LambdaForm$MH/0x000000000d58d400.invoke(java.base@25.0.5.1/LambdaForm$MH)
+    at java.lang.invoke.LambdaForm$MH/0x000000000c319400.invokeExact_MT(java.base@25.0.5.1/LambdaForm$MH)
+    at org.lwjgl.system.JNIBindingsImpl/0x000000000c2d0000.callPPI(Unknown Source)
+    at org.lwjgl.system.JNI.callPPI(JNI.java:2095)
+    at org.lwjgl.vulkan.KHRSwapchain.nvkQueuePresentKHR(KHRSwapchain.java:142)
+    at org.lwjgl.vulkan.KHRSwapchain.vkQueuePresentKHR(KHRSwapchain.java:148)
+[03:20:29] конец сценария combat
+[03:20:29] итог: снимков 16, ошибок 0
