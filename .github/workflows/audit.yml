@@ -102,7 +102,7 @@ jobs:
           python-version: ${{ inputs.python-version || '3.12' }}
 
       - name: Скачать отчёты всех suite-ов
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           pattern: audit-report-*
           merge-multiple: true
